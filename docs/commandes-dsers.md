@@ -27,3 +27,10 @@ AliExpress ne s'ouvre pas depuis le cloud (hôte bloqué, prix et délais dépen
   (adresse FR) ; personnalisation par champ texte de préférence. Les bijoux gravés partent presque toujours de Chine (≈ 2-4 j de
   fabrication + 7-15 j) : si aucune option < 10 j, changer le délai affiché sur le site.
 - Alternatives hors AliExpress (non vérifiées) : applis Shopify de bijoux personnalisés à la demande (ShineOn, Roxie, Spocket…).
+
+## Relier (mapper) un produit de la liste d'import à une fiche existante
+Ne PAS « Pousser vers Shopify » (ça crée une 2e fiche). DSers → **Mes produits** → fiche Shopify (ex. Le Jonc « Mes Mots ») →
+icône **Mapping** → **Mapping standard** → choisir le produit de la liste d'import (ou coller son lien AliExpress) → associer chaque
+variante (Argentée → Silver, Dorée → Gold, Rosée → Rose gold) → Sauvegarder. Les nouvelles commandes utilisent ce fournisseur ;
+une commande déjà placée chez AliExpress garde l'ancien (annuler la commande AliExpress non payée, puis la replacer depuis DSers).
+Ensuite : produit importé à supprimer de la liste d'import (sinon doublon).
