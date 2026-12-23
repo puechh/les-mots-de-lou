@@ -17,3 +17,13 @@ transmet PAS tout seul au vendeur AliExpress. Sans message, le vendeur envoie un
 6. Délais : fabrication 2-4 j + livraison 8-12 j. Si le délai annoncé (5-10 j) sera dépassé, prévenir la cliente par e-mail.
 
 ⚠️ Ne jamais recopier dans le dépôt (public) les textes gravés, noms ou adresses des clientes.
+
+## Trouver un fournisseur plus rapide (23/12/2026)
+AliExpress ne s'ouvre pas depuis le cloud (hôte bloqué, prix et délais dépendent du pays) → recherche à faire par l'utilisateur dans DSers :
+- Jonc : chercher `4mm heart hole engraved cuff bangle` (même modèle que le site : fin, petits cœurs ajourés) ; piste vue en recherche
+  web : aliexpress.us/item/3256802195200042 (4 mm, cœur, 4 finitions, ≈ 3,60 $, 3 000+ ventes, non vérifié).
+- Collier : `custom name necklace cursive stainless steel`, 3 finitions, police manuscrite.
+- Filtres : « Expédié depuis » France / Espagne / UE si proposé ; trier par commandes ; regarder la date de livraison vers la France
+  (adresse FR) ; personnalisation par champ texte de préférence. Les bijoux gravés partent presque toujours de Chine (≈ 2-4 j de
+  fabrication + 7-15 j) : si aucune option < 10 j, changer le délai affiché sur le site.
+- Alternatives hors AliExpress (non vérifiées) : applis Shopify de bijoux personnalisés à la demande (ShineOn, Roxie, Spocket…).

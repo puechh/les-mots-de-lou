@@ -603,3 +603,5 @@
 - Constat : DSers ne transmet pas la personnalisation (texte, prénom, police) ; la variante jonc mappée est « 8mm » (le site
   annonce un jonc fin ≈ 4 mm) ; police du collier = variante fournisseur. Procédure écrite : `docs/commandes-dsers.md`.
   (Aucune donnée de cliente recopiée ici.)
+- Demande utilisateur : trouver un jonc et un collier identiques livrés vite. AliExpress inaccessible depuis le cloud → méthode
+  de recherche DSers et piste de jonc 4 mm à cœurs notées dans `docs/commandes-dsers.md`.
