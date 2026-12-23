@@ -597,3 +597,9 @@
   L'aperçu en direct garde ses calculs carrés, posé au milieu de la même photo prolongée (`assets/*-v.webp`) → sans couture ;
   idem pour l'animation des cartes (carré au centre de la photo verticale). Testé au banc (iPhone 13), envoyé.
 - Reste horizontal : l'atelier de gravure de l'accueil (bande du jonc 2:1) — à voir avec l'utilisateur.
+
+## 23/12/2026 — 1re vraie commande à traiter dans DSers
+- Commande payée le 18/12 (3 bijoux : 2 joncs rosé et doré, 1 collier prénom doré), encore à commander chez le fournisseur.
+- Constat : DSers ne transmet pas la personnalisation (texte, prénom, police) ; la variante jonc mappée est « 8mm » (le site
+  annonce un jonc fin ≈ 4 mm) ; police du collier = variante fournisseur. Procédure écrite : `docs/commandes-dsers.md`.
+  (Aucune donnée de cliente recopiée ici.)
